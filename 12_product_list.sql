@@ -1,0 +1,1 @@
+select  FirstName, LastName, title from employees where title like '%manager%';
